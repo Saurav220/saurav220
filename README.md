@@ -17,10 +17,10 @@ In a [30-question evaluation](https://github.com/Saurav220/DocLens/blob/main/doc
 | Project | What you can do |
 | --- | --- |
 | [AlgoForge](https://github.com/Saurav220/Algoforge) | Practice Python algorithms offline on Android across 110 lessons. [Predict the next link](https://github.com/Saurav220/Algoforge/blob/main/docs/screenshots/adv-link-predict.png), step through the code and test recall a week later. |
-| [Relay AI Router](https://github.com/Saurav220/Router-between-Local-AI-and-API) | Chat through a FastAPI service that falls back to a local Ollama model when Groq is unavailable. |
-| [ContextForge](https://github.com/Saurav220/ContextManager) | Compare token estimates for a full chat history and a shorter prompt built from summaries, relevant memories and recent messages. |
-| [Compiler & linker visualizer](https://github.com/Saurav220/Explainer) | Follow C, Fortran and assembly code from separate source files to one executable. |
-| [Careline](https://github.com/Saurav220/Caregiver) | Try a sync demo that queues requests in encrypted SQLite storage and retries them when connectivity returns. |
+| [Relay AI Router](https://github.com/Saurav220/relay-ai-router) | Chat through a FastAPI service that falls back to a local Ollama model when Groq is unavailable. |
+| [ContextForge](https://github.com/Saurav220/contextforge) | Compare token estimates for a full chat history and a shorter prompt built from summaries, relevant memories and recent messages. |
+| [Compiler & linker visualizer](https://github.com/Saurav220/compiler-linker-visualizer) | Follow C, Fortran and assembly code from separate source files to one executable. |
+| [Careline](https://github.com/Saurav220/careline) | Try a sync demo that queues requests in encrypted SQLite storage and retries them when connectivity returns. |
 
 ## Tools I use
 
